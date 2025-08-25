@@ -1,0 +1,64 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.qizil{
+    background-color: red;
+    padding: 10px;
+    color: white;
+    margin:30px 30px 80px;
+    border-radius: 30px;
+    width: 300px;
+    height: 40px;
+text-align: center;
+align-items: center;
+justify-content: space-around;
+}
+
+.bir{
+      display: flex;
+    gap: 50px;
+}
+
+body{
+    background-color: #2c2f4a;
+    margin: 0;
+}
+
+.image{
+     width: 650px;
+    height: 350px;
+    border: 3px solid red;
+    margin: 5px 30px ;
+  
+}
+
+
+.qora{
+    background-color: black;
+    margin: 100px 700px ;
+    color: white;
+    width: 300px;
+    height: 80px;
+    font-size: 30px     ;
+    text-align: center;
+    padding: 25px;
+    border-radius: 30px;
+}
+
+.yozuv{
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  margin: 20px;
+  gap: 50px;
+}
+.yozuvcha{
+background-color: chartreuse;
+border: 50px solid red;
+padding: 30px;
+width: 500px;
+height: 250px;
+border-radius: 40px;
+}
